@@ -17,7 +17,7 @@
     "@depot/actions-public-oidc-client": "^1.1.0",
     "csv-parse": "^5.3.6",
     "execa": "^7.1.1",
-    "handlebars": "^4.7.7"
+    "handlebars": "^4.7.10"
   },
   "devDependencies": {
     "@tsconfig/node24": "24.0.4",
